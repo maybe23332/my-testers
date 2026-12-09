@@ -431,9 +431,9 @@
       -74.006
     ],
     "device": {
-      "name": "Pixel 8, Android 17",
+      "name": "Pixel 8, Android 17 (API 37.0)",
       "profile": "pixel_8",
-      "android_api": 37,
+      "android_api": "37.0",
       "font_scale": 1.0,
       "theme": "dark"
     }
